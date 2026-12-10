@@ -134,6 +134,3 @@ Place the generated `best.onnx` in `models/`.
 - [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
 - Traffic Violation Detection Dataset on Kaggle (by `guisahanes`)
 
-## Author
-
-**Sakshi Chaudhary** · [GitHub](https://github.com/sakshi-chaudhary91)
