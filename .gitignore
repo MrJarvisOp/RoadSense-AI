@@ -1,0 +1,16 @@
+# virtual environment
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# original PyTorch weights (app uses models/best.onnx)
+best.pt
+
+# local test images (dataset license unclear)
+samples/
+
+# secrets
+.env
