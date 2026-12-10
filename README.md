@@ -4,7 +4,7 @@
 
 RoadSense AI detects vehicles, pedestrians, traffic lights, traffic signs and speed limits (23 classes) using a fine-tuned **YOLOv8n** model. The model is exported to **ONNX** and served through a lightweight **Streamlit** app that runs on a normal CPU laptop, with no PyTorch or GPU needed at inference time.
 
-🔗 **Live Demo:** _add your Streamlit Cloud link here_
+🔗 **Live Demo:** https://roadsense-traffic-detector.streamlit.app/
 
 ---
 
